@@ -2,6 +2,7 @@
 
 Для работы программы нужно устнановить Python 3.10 и выше. 
 При установке выбрать "Add Python 3.10 to PATH"
+
 В cmd.exe установить requests командой: python -m pip install requests
 
 Программа для скачивания видео с Coub.com с полным звуком.

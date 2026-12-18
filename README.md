@@ -1,5 +1,7 @@
 # Coub Downloader 🎬
 
+1)Скачайте обновлённый файл coub_downloader.py в папке bin.
+
 Для работы программы нужно устнановить Python 3.10 и выше. 
 При установке выбрать "Add Python 3.10 to PATH"
 
